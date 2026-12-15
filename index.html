@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — A Little Arrival</title>
+  <style>
+    :root {
+      --bg-page: #FBF7EE;
+      --bg-paper: #F3E8D3;
+      --ink-primary: #3B2E2A;
+      --ink-secondary: #6E5D55;
+      --accent: #7A3E48;
+      --border: rgba(59, 46, 42, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 18px 64px;
+      background-color: var(--bg-page);
+      color: var(--ink-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--ink-primary);
+      letter-spacing: 0.01em;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg-paper);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-size: 0.875rem;
+      font-weight: 500;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.18s ease, color 0.18s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: #FFFDF8;
+    }
+
+    .paper {
+      background: var(--bg-paper);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 32px;
+      box-shadow: 0 8px 28px rgba(59, 46, 42, 0.05);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      line-height: 1.3;
+      color: var(--accent);
+    }
+
+    .meta {
+      margin: 0 0 28px;
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+    }
+
+    .summary-box {
+      background: var(--bg-page);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin: 0 0 28px;
+      font-size: 0.96rem;
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.15rem;
+      color: var(--ink-primary);
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 0 0 16px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--ink-secondary);
+    }
+
+    .lang-section {
+      display: none;
+    }
+
+    .lang-section.active {
+      display: block;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 20px 14px 48px;
+      }
+      .paper {
+        padding: 26px 20px;
+        border-radius: 14px;
+      }
+      h1 {
+        font-size: 1.45rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <div class="brand">A Little Arrival</div>
+      <div class="lang-switch" role="tablist" aria-label="Language switcher">
+        <button class="lang-btn active" id="btn-en" role="tab" aria-selected="true" onclick="setLang('en')">English</button>
+        <button class="lang-btn" id="btn-zh" role="tab" aria-selected="false" onclick="setLang('zh')">简体中文</button>
+      </div>
+    </div>
+
+    <main class="paper">
+      <!-- English Version -->
+      <section id="section-en" class="lang-section active" lang="en">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Effective Date: December 2026 &nbsp;·&nbsp; App: A Little Arrival (iOS)</p>
+
+        <div class="summary-box">
+          <strong>In short:</strong> A Little Arrival does not collect, sell, or share your personal data. Your to-do lists, journal pages, stickers, and shop progress stay privately on your device.
+        </div>
+
+        <h2>1. Information We Do Not Collect</h2>
+        <p>A Little Arrival is designed as an offline, privacy-first personal companion. We do not require an account or sign-in, and we do not operate servers that collect your personal information. Specifically, the App does <strong>not</strong> collect:</p>
+        <ul>
+          <li>Your name, email address, phone number, or contact details;</li>
+          <li>Your tasks, reminders, journal notes, mood selections, or sticker layouts;</li>
+          <li>Device identifiers, advertising IDs, location data, or usage analytics.</li>
+        </ul>
+        <p>The App contains no third-party advertising SDKs, no tracking frameworks, and no third-party analytics tools.</p>
+
+        <h2>2. On-Device Data Storage</h2>
+        <p>All content you create in A Little Arrival—including your to-do items, daily journal pages, mood clouds, treats, and companion preferences—is stored solely on your iPhone using local application storage and standard iOS preferences (<code>UserDefaults</code>). We cannot access, read, or recover your local data.</p>
+
+        <h2>3. Device Permissions</h2>
+        <p>A Little Arrival requests optional iOS permissions only when needed for specific features, and all processing happens strictly on your device:</p>
+        <ul>
+          <li><strong>Notifications:</strong> Used solely to schedule and deliver local task reminders that you explicitly set. Reminder text never leaves your device. You can manage or revoke notification permission at any time in iOS Settings.</li>
+          <li><strong>Motion &amp; Orientation Sensors:</strong> Used solely in real time to animate the gentle sway of the hanging lamp in the shop view. Motion sensor data is never recorded, saved, or transmitted.</li>
+        </ul>
+
+        <h2>4. Data Retention and Deletion</h2>
+        <p>Because all data is stored locally on your device, you remain in complete control. You can edit or delete individual tasks and journal entries within the App at any time. Uninstalling A Little Arrival from your device permanently removes all locally stored App data (subject to your own iOS device backup settings, if enabled).</p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>A Little Arrival does not knowingly collect any personal information from anyone, including children under the age of 13 (or the applicable age of digital consent in your jurisdiction).</p>
+
+        <h2>6. Changes to This Policy</h2>
+        <p>If we introduce optional features in future versions—such as iCloud sync or in-app purchases—we will update this Privacy Policy before those features take effect and revise the effective date above.</p>
+
+        <h2>7. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy or A Little Arrival, please contact us at:</p>
+        <p>
+          Developer: Esther Lu<br />
+          Email: <a href="mailto:576443834@qq.com">576443834@qq.com</a>
+        </p>
+      </section>
+
+      <!-- Simplified Chinese Version -->
+      <section id="section-zh" class="lang-section" lang="zh-Hans">
+        <h1>隐私政策</h1>
+        <p class="meta">生效日期：2026 年 12 月 &nbsp;·&nbsp; 应用名称：A Little Arrival（iOS）</p>
+
+        <div class="summary-box">
+          <strong>简而言之：</strong>A Little Arrival 不收集、不出售、也不向任何第三方共享你的个人数据。你的待办清单、手账内容、贴纸排版与小店进度全部仅保存在你的本地设备中。
+        </div>
+
+        <h2>1. 我们不收集的信息</h2>
+        <p>A Little Arrival 是一款注重隐私的离线陪伴应用。使用本应用无需注册或登录账号，我们也不运行收集个人数据的远程服务器。本应用<strong>不会</strong>收集：</p>
+        <ul>
+          <li>你的姓名、电子邮箱、手机号或通讯录信息；</li>
+          <li>你的待办事项、提醒内容、手账文字、心情记录或贴纸位置；</li>
+          <li>设备标识符、广告标识符（IDFA）、地理位置或使用行为统计数据。</li>
+        </ul>
+        <p>本应用未集成任何第三方广告 SDK、跨应用追踪框架或第三方数据分析工具。</p>
+
+        <h2>2. 本地数据存储</h2>
+        <p>你在 A Little Arrival 中创建的所有内容（包括待办计划、每日手账、心情云朵、小店饮品与烘焙记录、以及陪伴小狗偏好）仅保存在你的 iPhone 本地应用存储空间与 iOS 标准偏好设置（<code>UserDefaults</code>）中。开发者无法访问、查看或恢复你的本地数据。</p>
+
+        <h2>3. 设备权限说明</h2>
+        <p>本应用仅在你主动使用对应功能时请求必要的系统权限，且全部数据仅在设备端实时处理：</p>
+        <ul>
+          <li><strong>通知权限：</strong>仅用于在你设定待办提醒时，通过系统本地通知按时向你发送提醒。提醒文本不会离开你的设备，你可随时在 iOS「设置」中关闭通知权限。</li>
+          <li><strong>动作与方向传感器：</strong>仅用于实时驱动小店吊灯随手机倾斜轻轻晃动的视觉动效。传感器数据不会被记录、存储或上传。</li>
+        </ul>
+
+        <h2>4. 数据保存与删除</h2>
+        <p>由于所有数据均保存在你的本地设备上，你始终拥有完全的控制权。你可以随时在应用内编辑或删除单条待办与手账记录；从设备卸载 A Little Arrival 后，所有本地应用数据将被一并清除（若你开启了系统级 iPhone 整机备份，则受你的 iOS 系统备份设置管理）。</p>
+
+        <h2>5. 儿童隐私</h2>
+        <p>本应用不向任何用户（包括未满 13 周岁或所在司法辖区规定的未成年人）收集任何个人信息。</p>
+
+        <h2>6. 隐私政策的更新</h2>
+        <p>如后续版本新增可选功能（例如 iCloud 同步或应用内购买），我们将在新功能上线前更新本隐私政策，并在页面顶部更新生效日期。</p>
+
+        <h2>7. 联系我们</h2>
+        <p>如果你对本隐私政策或 A Little Arrival 有任何疑问或建议，欢迎通过以下方式联系我们：</p>
+        <p>
+          开发者：Esther Lu<br />
+          联系邮箱：<a href="mailto:576443834@qq.com">576443834@qq.com</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 Esther Lu · A Little Arrival
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const isEn = lang === 'en';
+      document.getElementById('section-en').classList.toggle('active', isEn);
+      document.getElementById('section-zh').classList.toggle('active', !isEn);
+      document.getElementById('btn-en').classList.toggle('active', isEn);
+      document.getElementById('btn-zh').classList.toggle('active', !isEn);
+      document.getElementById('btn-en').setAttribute('aria-selected', String(isEn));
+      document.getElementById('btn-zh').setAttribute('aria-selected', String(!isEn));
+      document.documentElement.lang = isEn ? 'en' : 'zh-Hans';
+    }
+    if (navigator.language && navigator.language.toLowerCase().startsWith('zh')) {
+      setLang('zh');
+    }
+  </script>
+</body>
+</html>
